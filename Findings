@@ -1,0 +1,5 @@
+# Uart Settings
+- Baud Rate: 230400
+- Parity: None
+- Databits: 8
+- Stopbits: 1
